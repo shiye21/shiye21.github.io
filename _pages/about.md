@@ -45,6 +45,7 @@ A solid mathematical background and sufficient programming skills are required. 
 # 🔥 News 
 <div id="news-section">  
   <ul>
+        <li><em>2026.7</em>: Our paper "Hierarchical Constrained Reinforcement Learning with Dynamic Boundary for Spatio-Temporal Vehicle-to-Grid Scheduling" received the <strong>Best Student Paper Award Runner-Up</strong> at <strong>World Artificial Intelligence Conference Academic 2026</strong>. Congratulations to Haoyu Yan, Shutong Ding, Jiebao Zhang, Xi Yao, Yu Liu, Haoyu Wang, and Chenchi Luo!</li>
     <li><em>2026.7</em>: <strong>ACM MM 2026</strong> +3. 100% Acceptance Rate.</li>
     <li><em>2026.5</em>: <strong>ICML 2026</strong> +7. </li>
     <li><em>2026.4</em>: I will serve as an Area Chair for <strong>CoRL 2026</strong>. </li>
@@ -130,6 +131,18 @@ Yixuan Wang#, Shutong Ding#, Ke Hu#, Tianxiang Gui, Jingya Wang, **Ye Shi\***
 </div>
 </div>
 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='https://ggc29.github.io/CReL/static/images/teaser.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**CReL: Conformal Reliability: A New Evaluation Metric for Conditional Generation, ICML 2026.** 
+
+Yachen Gao, Xinwei Sun, Yikai Wang, **Ye Shi**, Jingya Wang, Jianfeng Feng, Yanwei Fu
+
+[[**paper**]](https://arxiv.org/abs/2605.30807) [[**project**]](https://ggc29.github.io/CReL/)
+
+</div>
+</div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/CGPO.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -142,6 +155,18 @@ Shutong Ding#, Zejia Zhong#, Zhongyi Wang, Ke Hu, Bikang Pan, Jingya Wang, **Ye 
 </div>
 </div>
 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='https://discoforcing.github.io/static/images/teaser.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**DiscoForcing: A Unified Framework for Real-Time Audio-Driven Character Control with Diffusion Forcing, ICML 2026.** 
+
+Kaiyang Ji#, Bingsheng Qian#, Binghuan Wu, Kangyi Chen, **Ye Shi**, Jingya Wang*
+
+[[**paper**]](https://arxiv.org/abs/2605.28491) [[**project**]](https://discoforcing.github.io/) [[**code**]](https://github.com/CurMack/DiscoForcing)
+
+</div>
+</div>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/DiOpt.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
