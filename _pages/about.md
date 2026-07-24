@@ -161,7 +161,7 @@ Shutong Ding#, Zejia Zhong#, Zhongyi Wang, Ke Hu, Bikang Pan, Jingya Wang, **Ye 
 
 **DiscoForcing: A Unified Framework for Real-Time Audio-Driven Character Control with Diffusion Forcing, ICML 2026.** 
 
-Kaiyang Ji#, Bingsheng Qian#, Binghuan Wu, Kangyi Chen, **Ye Shi**, Jingya Wang*
+Kaiyang Ji#, Bingsheng Qian#, Binghuan Wu, Kangyi Chen, **Ye Shi**, Jingya Wang\*
 
 [[**paper**]](https://arxiv.org/abs/2605.28491) [[**project**]](https://discoforcing.github.io/) [[**code**]](https://github.com/CurMack/DiscoForcing)
 
