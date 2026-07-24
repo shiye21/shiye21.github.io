@@ -167,34 +167,10 @@ Kaiyang Ji#, Bingsheng Qian#, Binghuan Wu, Kangyi Chen, **Ye Shi**, Jingya Wang\
 
 </div>
 </div>
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/DiOpt.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/DBC.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**DiOpt: Diffusion-based Learning Framework for Constrained Nonconvex Optimization with Weighted Bootstrapped Refinement, ICML 2026.** 
-
-Shutong Ding#, Yimiao Zhou#, Ke Hu, Xi Yao, Junchi Yan, Xiaoying Tang, **Ye Shi\***
-
-[[**paper**]](https://arxiv.org/abs/2502.10330) [[**code**]](https://github.com/wadx2019/diopt) [[**project**]](https://dingsht.tech/diopt-webpage/)
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/VLMRMD.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Human-Object Interaction via Automatically Designed VLM-Guided Motion Policy, ICLR 2026.** 
-
-Zekai Deng, **Ye Shi**, Kaiyang Ji, Lan Xu, Shaoli Huang, Jingya Wang\*
-
-[[**paper**]](https://arxiv.org/abs/2503.18349) [[**project**]](https://vlm-rmd.github.io/) [[**code**]](https://github.com/VLM-RMD/VLM-RMD-release)
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/DBC.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**DBC: Distributional Reinforcement Learning with Diffusion Bridge Critics, arXiv 2026.** 
+**DBC: Distributional Reinforcement Learning with Diffusion Bridge Critics, ICML 2026.** 
 
 Shutong Ding#, Yimiao Zhou#, Ke Hu, Mokai Pan, Shan Zhong, Yanwei Fu, Jingya Wang, **Ye Shi\***
 
@@ -223,6 +199,30 @@ Zhaoyang Liu, Mokai Pan, Zhongyi Wang, Kaizhen Zhu, Haotao Lu, Jingya Wang, **Ye
 Kaizhen Zhu#, Mokai Pan#, Zhechuan Yu, Jingya Wang, Jingyi Yu, **Ye Shi\***
 
 [[**paper**]](https://arxiv.org/abs/2509.24531) [[**code**]](https://github.com/zhukaizhen/diffusion_bridge_flow_matching)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/DiOpt.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**DiOpt: Diffusion-based Learning Framework for Constrained Nonconvex Optimization with Weighted Bootstrapped Refinement, ICML 2026.** 
+
+Shutong Ding#, Yimiao Zhou#, Ke Hu, Xi Yao, Junchi Yan, Xiaoying Tang, **Ye Shi\***
+
+[[**paper**]](https://arxiv.org/abs/2502.10330) [[**code**]](https://github.com/wadx2019/diopt) [[**project**]](https://dingsht.tech/diopt-webpage/)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/VLMRMD.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Human-Object Interaction via Automatically Designed VLM-Guided Motion Policy, ICLR 2026.** 
+
+Zekai Deng, **Ye Shi**, Kaiyang Ji, Lan Xu, Shaoli Huang, Jingya Wang\*
+
+[[**paper**]](https://arxiv.org/abs/2503.18349) [[**project**]](https://vlm-rmd.github.io/) [[**code**]](https://github.com/VLM-RMD/VLM-RMD-release)
 
 </div>
 </div>
