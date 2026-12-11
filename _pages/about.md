@@ -20,18 +20,12 @@ redirect_from:
 Dr. Ye Shi received the Ph.D. degree at the University of Technology Sydney, Australia in 2018. Dr Shi served as a Research Assistant at the University of New South Wales, Australia and a Postdoctoral Fellow at the University of Technology Sydney from 2017 to 2020. Dr. Shi has been an Assistant Professor (PI) in the School of Information Science and Technology at ShanghaiTech University since January 2021. He is leading the YesAI Lab at ShanghaiTech University. 
 
 # ✡️ Research Interests 
-<!-- 
-- **Trustworthy AI:** controllable, robust, efficient, and safe AI methods, particularly interested in Diffusion Models, Reinforcement Learning and Large Multimodal Models; 
 
-- **Deep Learning Basics:** Optimal Transport, optimization layer, deep equilibrium models;
+We study how generative models can satisfy constraints, learn from rewards, and improve a robot's actions through experience.
 
-- **AI \& Optimization Applications**: optimization and control, humanoid robot, embodied AI, smart grid, etc.  -->
-
-<!-- **Quantum Computing**: quantum annealing, quantum machine learning. --> 
-
-Our recent research interests mainly focus on the Embodied AI, Generative Models, Large Multimodal Models, and on the fundamental optimizations underlying them. We are interested in developing AI algorithms that are more controllable, robust, efficient, and safe. Moreover, our target is to use the developed AI methods for various scientific applications, e.g., humanoid robots, smart grids, etc. 
-
-<!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'> Google Scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
+- **Controllable generation.** How can a diffusion model satisfy an observation or reach a prescribed endpoint? In DSG we constrain each guidance update to a sphere. UniDB uses optimal control to steer samples toward an endpoint, and UniDB++ uses the bridge dynamics to reduce the number of sampling steps.
+- **Diffusion reinforcement learning.** We use value estimates and rewards to train diffusion policies for continuous control. Our work spans Q-weighted policy optimization (QVPO), on-policy learning (GenPO), and critic guidance (CGPO).
+- **Recursive self-improvement in embodied AI.** We study how a robot can use a failed attempt to guide its next round of training. A world model generates variations of the failed task, and trials on hardware show whether the revised policy has learned the skill. For manipulation, we use vision and touch to identify when contact is lost and where a grasp needs correction.
 
 # 🔊 Position Openings 
 
@@ -45,8 +39,11 @@ A solid mathematical background and sufficient programming skills are required. 
 # 🔥 News 
 <div id="news-section">  
   <ul>
-        <li><em>2026.7</em>: Our paper "Hierarchical Constrained Reinforcement Learning with Dynamic Boundary for Spatio-Temporal Vehicle-to-Grid Scheduling" received the <strong>Best Student Paper Award Runner-Up</strong> at <strong>World Artificial Intelligence Conference Academic 2026</strong>. Congratulations to Haoyu Yan, Shutong Ding, Jiebao Zhang, Xi Yao, Yu Liu, Haoyu Wang, and Chenchi Luo!</li>
-    <li><em>2026.7</em>: <strong>ACM MM 2026</strong> +3. 100% Acceptance Rate.</li>
+    <li><em>2026.12</em>: Shenzhen Loop Area Institute invited me to speak on interactive worlds and reinforcement learning at its December 9 seminar. <a href="https://www.slai.edu.cn/zh-hans/event/718">Seminar announcement</a></li>
+    <li><em>2026.11</em>: ShanghaiTech recognized me as an outstanding faculty advisor for undergraduate social practice. Our Huanggang team won second prize at the university showcase. <a href="https://www.shanghaitech.edu.cn/2026/1130/c1001a1130353/page.htm">University announcement</a></li>
+    <li><em>2026.11</em>: TactiDex, our benchmark for learning dexterous manipulation from human touch, was an oral presentation at ACM Multimedia 2026. <a href="https://tactidex.github.io/">Project</a></li>
+    <li><em>2026.7</em>: Our paper "Hierarchical Constrained Reinforcement Learning with Dynamic Boundary for Spatio-Temporal Vehicle-to-Grid Scheduling" received the <strong>Best Student Paper Award Runner-Up</strong> at <strong>World Artificial Intelligence Conference Academic 2026</strong>. Congratulations to Haoyu Yan, Shutong Ding, Jiebao Zhang, Xi Yao, Yu Liu, Haoyu Wang, and Chenchi Luo!</li>
+    <li><em>2026.7</em>: Three papers were accepted at <strong>ACM Multimedia 2026</strong>: <a href="https://tactidex.github.io/">TactiDex</a>, <a href="https://arflow2025.github.io/">ARFlow</a>, and <a href="https://super-star-2026.github.io/">Super Star</a>.</li>
     <li><em>2026.5</em>: <strong>ICML 2026</strong> +7. </li>
     <li><em>2026.4</em>: I will serve as an Area Chair for <strong>CoRL 2026</strong>. </li>
     <li><em>2026.3</em>: I gave a talk at <strong>Nvidia GTC 2026</strong>. </li>
@@ -119,38 +116,50 @@ A solid mathematical background and sufficient programming skills are required. 
  
 # 📝 Selected Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/SteerGenPO.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2026 Oral</div><img src='https://tactidex.github.io/static/images/f3_dataset.png' alt="Hand poses paired with measured contact pressure" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**SteerGenPO: Steering Generative Reinforcement Learning into Stable Robotic Controller, arXiv 2026.** 
+**TactiDex: A Real-World Tactile-Guided Benchmark for Human-Like Dexterous Manipulation, ACM Multimedia 2026 (Oral).**
 
-Yixuan Wang#, Shutong Ding#, Ke Hu#, Tianxiang Gui, Jingya Wang, **Ye Shi\***
+Suting Ni, Hanbing Zhang, Zhenyu Wei, Guo Chen, Chixuan Zhang, **Ye Shi**, Jingya Wang\*
 
-[[**paper**]](https://arxiv.org/abs/2606.16572)
+[[**paper**]](https://arxiv.org/abs/2607.09190) [[**project**]](https://tactidex.github.io/)
 
 </div>
 </div>
 
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='https://ggc29.github.io/CReL/static/images/teaser.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2026</div><img src='https://super-star-2026.github.io/static/images/L2L.png' alt="Streaming interaction and gesture generation in Super Star" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**CReL: Conformal Reliability: A New Evaluation Metric for Conditional Generation, ICML 2026.** 
+**Super Star: Towards Streaming Real-time Interactive Agents for Digital Humans, ACM Multimedia 2026.**
 
-Yachen Gao, Xinwei Sun, Yikai Wang, **Ye Shi**, Jingya Wang, Jianfeng Feng, Yanwei Fu
+Wentao Jiang, Youchen Xie, Haidi Fan, Yajing Chen, Xin Wang, **Ye Shi**, Jingya Wang\*
 
-[[**paper**]](https://arxiv.org/abs/2605.30807) [[**project**]](https://ggc29.github.io/CReL/)
+[[**paper**]](https://arxiv.org/abs/2608.24909) [[**project**]](https://super-star-2026.github.io/)
 
 </div>
 </div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TMM 2026</div><img src='https://takiee.github.io/gaze-hoi/static/images/teaser.png' alt="Gaze and hand motion during object interaction" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Gaze-Guided Hand-Object Interaction Synthesis: Dataset and Method, IEEE Transactions on Multimedia, 2026.**
+
+Jie Tian, Ran Ji, Lingxiao Yang, Suting Ni, Yuexin Ma, Lan Xu, Jingyi Yu, **Ye Shi**, Jingya Wang
+
+[[**paper**]](https://doi.org/10.1109/TMM.2026.3710081) [[**project**]](https://takiee.github.io/gaze-hoi/)
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/CGPO.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**CGPO: Sample-Efficient Diffusion-based Reinforcement Learning with Critic Guidance, ICML 2026.** 
+**Sample-Efficient Diffusion-based Reinforcement Learning with Critic Guidance, ICML 2026.**
 
 Shutong Ding#, Zejia Zhong#, Zhongyi Wang, Ke Hu, Bikang Pan, Jingya Wang, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2605.30056) [[**code**]](https://github.com/wadx2019/cgpo) [[**project**]](https://dingsht.tech/cgpo-webpage/)
+[[**paper**]](https://proceedings.mlr.press/v306/ding26z.html) [[**code**]](https://github.com/wadx2019/cgpo) [[**CGPO project**]](https://dingsht.tech/cgpo-webpage/)
 
 </div>
 </div>
@@ -163,42 +172,30 @@ Shutong Ding#, Zejia Zhong#, Zhongyi Wang, Ke Hu, Bikang Pan, Jingya Wang, **Ye 
 
 Kaiyang Ji#, Bingsheng Qian#, Binghuan Wu, Kangyi Chen, **Ye Shi**, Jingya Wang\*
 
-[[**paper**]](https://arxiv.org/abs/2605.28491) [[**project**]](https://discoforcing.github.io/) [[**code**]](https://github.com/CurMack/DiscoForcing)
+[[**paper**]](https://proceedings.mlr.press/v306/ji26h.html) [[**project**]](https://discoforcing.github.io/) [[**code**]](https://github.com/CurMack/DiscoForcing)
 
 </div>
 </div>
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/DBC.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**DBC: Distributional Reinforcement Learning with Diffusion Bridge Critics, ICML 2026.** 
-
-Shutong Ding#, Yimiao Zhou#, Ke Hu, Mokai Pan, Shan Zhong, Yanwei Fu, Jingya Wang, **Ye Shi\***
-
-[[**paper**]](https://arxiv.org/abs/2602.05783)
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/BridgePolicy.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Sample from What You See: Visuomotor Policy Learning via Diffusion Bridge with Observation-Embedded Stochastic Differential Equation, ICML 2026.** 
 
-Zhaoyang Liu, Mokai Pan, Zhongyi Wang, Kaizhen Zhu, Haotao Lu, Jingya Wang, **Ye Shi\***
+Zhaoyang Liu, Mokai Pan, Zhongyi Wang, Kaizhen Zhu, Haotao Lu, Haipeng Zhang, Jingya Wang, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2512.07212) [[**project**]](https://jianghcsr.github.io/BridgePolicy_page/) [[**code**]](https://github.com/jianghcsr/BridgePolicy)
+[[**paper**]](https://proceedings.mlr.press/v306/liu26db.html) [[**BridgePolicy project**]](https://jianghcsr.github.io/BridgePolicy_page/) [[**code**]](https://github.com/jianghcsr/BridgePolicy)
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026 </div><img src='images/DBFM.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/DBFM.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Diffusion Bridge or Flow Matching? A Unifying Framework and Comparative Analysis, ICML 2026.** 
 
 Kaizhen Zhu#, Mokai Pan#, Zhechuan Yu, Jingya Wang, Jingyi Yu, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2509.24531) [[**code**]](https://github.com/zhukaizhen/diffusion_bridge_flow_matching)
+[[**paper**]](https://proceedings.mlr.press/v306/zhu26ak.html) [[**code**]](https://github.com/zhukaizhen/diffusion_bridge_flow_matching)
 
 </div>
 </div>
@@ -206,11 +203,11 @@ Kaizhen Zhu#, Mokai Pan#, Zhechuan Yu, Jingya Wang, Jingyi Yu, **Ye Shi\***
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/DiOpt.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**DiOpt: Diffusion-based Learning Framework for Constrained Nonconvex Optimization with Weighted Bootstrapped Refinement, ICML 2026.** 
+**Diffusion-based learning framework for Constrained Nonconvex Optimization with Weighted Bootstrapped Refinement, ICML 2026.**
 
 Shutong Ding#, Yimiao Zhou#, Ke Hu, Xi Yao, Junchi Yan, Xiaoying Tang, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2502.10330) [[**code**]](https://github.com/wadx2019/diopt) [[**project**]](https://dingsht.tech/diopt-webpage/)
+[[**paper**]](https://proceedings.mlr.press/v306/ding26aa.html) [[**arXiv**]](https://arxiv.org/abs/2502.10330) [[**code**]](https://github.com/wadx2019/diopt) [[**DiOpt project**]](https://dingsht.tech/diopt-webpage/)
 
 </div>
 </div>
@@ -222,7 +219,7 @@ Shutong Ding#, Yimiao Zhou#, Ke Hu, Xi Yao, Junchi Yan, Xiaoying Tang, **Ye Shi\
 
 Zekai Deng, **Ye Shi**, Kaiyang Ji, Lan Xu, Shaoli Huang, Jingya Wang\*
 
-[[**paper**]](https://arxiv.org/abs/2503.18349) [[**project**]](https://vlm-rmd.github.io/) [[**code**]](https://github.com/VLM-RMD/VLM-RMD-release)
+[[**paper**]](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a415e3ce02c7894929df2f01f811b6ed-Abstract-Conference.html) [[**arXiv**]](https://arxiv.org/abs/2503.18349) [[**VLM-RMD project**]](https://vlm-rmd.github.io/) [[**code**]](https://github.com/VLM-RMD/VLM-RMD-release)
 
 </div>
 </div>
@@ -230,36 +227,23 @@ Zekai Deng, **Ye Shi**, Kaiyang Ji, Lan Xu, Shaoli Huang, Jingya Wang\*
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2026</div><img src='images/UniDBpp.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**UniDB++: A Unified and Fast-Sampling Diffusion Bridge Framework via Stochastic Optimal Control, IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026.** 
+**A Unified and Fast-Sampling Diffusion Bridge Framework via Stochastic Optimal Control, IEEE Transactions on Pattern Analysis and Machine Intelligence, 48(11), 13873–13885, 2026.**
 
 Mokai Pan#, Kaizhen Zhu#, Yuexin Ma, Yanwei Fu, Jingyi Yu, Jingya Wang, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2505.21528) [[**code**]](https://github.com/2769433owo/UniDB-plusplus)
+[[**paper**]](https://doi.org/10.1109/TPAMI.2026.3710696) [[**UniDB++ code**]](https://github.com/2769433owo/UniDB-plusplus)
 
 </div>
 </div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/DreamPolicy.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**DreamPolicy: A Unified World-model Policy for Scalable Humanoid Locomotion, arXiv 2025.** 
-
-Yahao Fan#, Tianxiang Gui#, Kaiyang Ji#, Shutong Ding, Chixuan Zhang, Yifeng Xu, Ke Yang, Jiayuan Gu, Jingyi Yu, Jingya Wang\*, **Ye Shi\***
-
-[[**paper**]](https://arxiv.org/abs/2505.18780) [[**project**]](https://dreampolicy.github.io/)
-
-</div>
-</div>
-
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 Oral</div><img src='images/OpenHOI.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **OpenHOI: Open-World Hand-Object Interaction Synthesis with Multimodal Large Language Model, <span style="color:red;">NeurIPS 2025 Oral (0.3%).</span>** 
 
-Zhenhao Zhang, **Ye Shi\*** , Lingxiao Yang, Suting Ni, Qi Ye, Jingya Wang* 
+Zhenhao Zhang, **Ye Shi\***, Lingxiao Yang, Suting Ni, Qi Ye, Jingya Wang\*
 
-[[**paper**]](https://www.arxiv.org/abs/2505.18947)
+[[**paper**]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f376f5dff6f6ec6364aea7a46ab49574-Abstract-Conference.html)
 
 </div>
 </div>
@@ -271,9 +255,9 @@ Zhenhao Zhang, **Ye Shi\*** , Lingxiao Yang, Suting Ni, Qi Ye, Jingya Wang*
 
 Shutong Ding#, Ke Hu#, Shan Zhong, Haoyang Luo, Weinan Zhang, Jingya Wang, Jun Wang, **Ye Shi\***
 
-[[**paper**]](https://www.arxiv.org/abs/2505.18763)
+[[**paper**]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/bd31bfd4caa85bffe07a35568182cdfa-Abstract-Conference.html)
 [[**code**]](https://github.com/wadx2019/genpo)
-[[**project**]](https://anonymous-project365.github.io/)
+[[**project**]](https://dingsht.tech/genpo-webpage/)
 
 </div>
 </div>
@@ -285,7 +269,7 @@ Shutong Ding#, Ke Hu#, Shan Zhong, Haoyang Luo, Weinan Zhang, Jingya Wang, Jun W
 
 Kaiyang Ji, **Ye Shi\***, Zichen Jin, Kangyi Chen, Lan Xu, Yuexin Ma, Jingyi Yu, Jingya Wang\*
 
-[[**paper**]](https://www.arxiv.org/abs/2508.02106)
+[[**paper**]](https://openaccess.thecvf.com/content/ICCV2025/papers/Ji_Towards_Immersive_Human-X_Interaction_A_Real-Time_Framework_for_Physically_Plausible_ICCV_2025_paper.pdf)
 [[**project**]](https://humanx-interaction.github.io)
 
 </div>
@@ -298,7 +282,7 @@ Kaiyang Ji, **Ye Shi\***, Zichen Jin, Kangyi Chen, Lan Xu, Yuexin Ma, Jingyi Yu,
 
 Kaizhen Zhu\#, Mokai Pan\#, Yuexin Ma, Yanwei Fu, Jingyi Yu, Jingya Wang, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2502.05749)
+[[**paper**]](https://proceedings.mlr.press/v267/zhu25o.html)
 [[**project**]](https://unidb-soc.github.io/UniDB_page)
 [[**code**]](https://github.com/UniDB-SOC/UniDB)
 
@@ -312,33 +296,8 @@ Kaizhen Zhu\#, Mokai Pan\#, Yuexin Ma, Yanwei Fu, Jingyi Yu, Jingya Wang, **Ye S
 
 Bikang Pan\#, Qun Li\#, Xiaoying Tang, Wei Huang, Zhen Fang, Feng Liu, Jingya Wang, Jingyi Yu, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2412.01256v1)
+[[**paper**]](https://openaccess.thecvf.com/content/CVPR2025/papers/Pan_NLPrompt_Noise-Label_Prompt_Learning_for_Vision-Language_Models_CVPR_2025_paper.pdf)
 [[**code**]](https://github.com/qunovo/NLPrompt)
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ArXiv</div><img src='images/DreamPolicy.jpg' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Exploring the Boundary of Diffusion-based Methods for Solving Constrained Optimization, arXiv:2502.10330**
-
-Shutong Ding, Yimiao Zhou, Ke Hu, Xi Yao, Junchi Yan, Xiaoying Tang, **Ye Shi\***
-
-[[**paper**]](https://arxiv.org/abs/2502.10330)
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ArXiv</div><img src='images/RMD.jpg' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Human-Object Interaction via Automatically Designed VLM-Guided Motion Policy, ArXiv:2503.18349**
-
-Zekai Deng, **Ye Shi**, Kaiyang Ji, Lan Xu, Shaoli Huang, Jingya Wang
-
-[[**paper**]](https://arxiv.org/pdf/2503.18349)
-[[**project**]](https://rmd-hoi.github.io/)
 
 </div>
 </div>
@@ -350,7 +309,7 @@ Zekai Deng, **Ye Shi**, Kaiyang Ji, Lan Xu, Shaoli Huang, Jingya Wang
 
 Shijie Wu\#, Yihang Zhu\#, Yunao Huang, Kaizhen Zhu, Jiayuan Gu, Jingyi Yu, **Ye Shi\***, Jingya Wang\*
 
-[[**paper**]](https://arxiv.org/abs/2412.03142)
+[[**paper**]](https://openaccess.thecvf.com/content/CVPR2025/papers/Wu_AffordDP_Generalizable_Diffusion_Policy_with_Transferable_Affordance_CVPR_2025_paper.pdf)
 [[**project**]](https://afforddp.github.io/)
 [[**code**]](https://github.com/SshiJwu/AffordDP)
 
@@ -362,9 +321,9 @@ Shijie Wu\#, Yihang Zhu\#, Yunao Huang, Kaizhen Zhu, Jiayuan Gu, Jingyi Yu, **Ye
 
 **SeqAfford: Sequential 3D Affordance Reasoning via Multimodal Large Language Model,	CVPR 2025.**
 
-Chunlin Yu\#, Hanqing Wang\#, **Ye Shi**, Haoyang Luo, Sibei Yang, Jingyi Yu, Jingya Wang
+Chunlin Yu\#, Hanqing Wang\#, **Ye Shi**, Haoyang Luo, Sibei Yang, Jingyi Yu, Jingya Wang\*
 
-[[**paper**]](https://arxiv.org/abs/2412.01550) 
+[[**paper**]](https://openaccess.thecvf.com/content/CVPR2025/papers/Yu_SeqAfford_Sequential_3D_Affordance_Reasoning_via_Multimodal_Large_Language_Model_CVPR_2025_paper.pdf)
 [[**project**]](https://seq-afford.github.io/)
 [[**code**]](https://github.com/hq-King/SeqAfford)
 
@@ -378,7 +337,7 @@ Chunlin Yu\#, Hanqing Wang\#, **Ye Shi**, Haoyang Luo, Sibei Yang, Jingyi Yu, Ji
 
 Shutong Ding, Ke Hu, Zhenhao Zhang, Kan Ren, Weinan Zhang, Jingyi Yu, Jingya Wang, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2405.16173)
+[[**paper**]](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6111371a868af8dcfba0f96ad9e25ae3-Abstract-Conference.html)
 [[**project**]](https://dingsht.tech/qvpo-webpage)
 [[**code**]](https://github.com/wadx2019/qvpo)
 
@@ -406,7 +365,7 @@ Haixiang Sun, **Ye Shi\***
 
 Bikang Pan, Wei Huang*, **Ye Shi\***
 
-[[**paper**]](https://arxiv.org/abs/2409.19610)
+[[**paper**]](https://proceedings.neurips.cc/paper_files/paper/2024/hash/36721d1209a059dcb7a090dd543f34c4-Abstract-Conference.html)
 [[**code**]](https://github.com/PanBikang/PromptFolio)
 
 </div>
@@ -419,7 +378,7 @@ Bikang Pan, Wei Huang*, **Ye Shi\***
 
 Lingxiao Yang, Shutong Ding, Yifan Cai, Jingyi Yu, Jingya Wang, **Ye Shi\***
 
-[[**paper**]](https://openreview.net/pdf?id=VtqyurB4Af)
+[[**paper**]](https://proceedings.mlr.press/v235/yang24h.html)
 [[**code**]](https://github.com/LingxiaoYang2023/DSG2024)
 
 </div>
@@ -432,7 +391,7 @@ Lingxiao Yang, Shutong Ding, Yifan Cai, Jingyi Yu, Jingya Wang, **Ye Shi\***
 
 Tianyu Cui, Hongxia Li, Jingya Wang, **Ye Shi\***
 
-[[**paper**]](https://openreview.net/pdf?id=YYwERRXsJW)
+[[**paper**]](https://proceedings.mlr.press/v235/cui24c.html)
 [[**code**]](https://github.com/TianyuCuiOvO/FedPGP)
 
 </div>
@@ -550,7 +509,7 @@ Shutong Ding\#, Tianyu Cui\#, Jingya Wang, **Ye Shi\***
 
 Wanxing Chang, **Ye Shi**, Jingya Wang
 
-[[**paper**]](https://arxiv.org/abs/2312.06221)
+[[**paper**]](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b0da24d136f46bfaee78e8da907127e-Abstract-Conference.html)
 [[**project**]](https://changwxx.github.io/CSOT-webpage/)
 [[**code**]](https://github.com/changwxx/CSOT-for-LNL)
 
@@ -589,9 +548,9 @@ Chunlin Yu, **Ye Shi**, Jingya Wang
 
 **Knowledge-Aware Federated Active Learning with Non-IID Data, ICCV, 2023**
 
-Yu-Tong Cao, **Ye Shi**, Jingya Wang, Baosheng Yu, Dacheng Tao
+Yu-Tong Cao, **Ye Shi**, Baosheng Yu, Jingya Wang, Dacheng Tao
 
-[[**paper**]](https://arxiv.org/pdf/2211.13579.pdf) 
+[[**paper**]](https://openaccess.thecvf.com/content/ICCV2023/papers/Cao_Knowledge-Aware_Federated_Active_Learning_with_Non-IID_Data_ICCV_2023_paper.pdf)
 [[**code**]](https://github.com/ycao5602/KAFAL) 
 
 <!--
@@ -611,14 +570,14 @@ Chaofan Huo, **Ye Shi**, Yuexin Ma, Lan Xu, Jingyi Yu, Jingya Wang
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TNNLS 2023</div><img src='images/publications/FedTP.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TNNLS 2024</div><img src='images/publications/FedTP.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**FedTP: Federated Learning by Transformer Personalization, IEEE Transactions on Neural Networks and Learning Systems, 2023**
+**FedTP: Federated Learning by Transformer Personalization, IEEE Transactions on Neural Networks and Learning Systems, 35(10), 13426–13440, 2024 (online 2023).**
 
-Hongxia Li\#, Zhongyi Cai\#, Jingya Wang, Jiangnan Tang, Weipng Ding, Chin-Teng Lin, **Ye Shi\***
+Hongxia Li\#, Zhongyi Cai\#, Jingya Wang, Jiangnan Tang, Weiping Ding, Chin-Teng Lin, **Ye Shi\***
 
-[[**paper**]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10130784) [[**code**]](https://github.com/zhyczy/FedTP)
+[[**paper**]](https://doi.org/10.1109/TNNLS.2023.3269062) [[**code**]](https://github.com/zhyczy/FedTP)
 
 </div>
 </div>
@@ -653,7 +612,7 @@ Leijie Zhang, **Ye Shi\***, Yu-Cheng Chang and Chin-Teng Lin\*
 
 **Alternating Differentiation for Optimization Layers, ICLR 2023**
 
-Haixiang Sun, **Ye Shi\***, Jingya Wang, Hoang Duong Tuan, H.V. Poor, Dacheng Tao
+Haixiang Sun, **Ye Shi\***, Jingya Wang, Hoang Duong Tuan, H. Vincent Poor, Dacheng Tao
 
 [[**paper**]](https://openreview.net/pdf?id=KKBMz-EL4tD) [[**code**]](https://github.com/HxSun08/Alt-Diff)
 </div>
@@ -666,7 +625,7 @@ Haixiang Sun, **Ye Shi\***, Jingya Wang, Hoang Duong Tuan, H.V. Poor, Dacheng Ta
 
 Juze Zhang, **Ye Shi\***, Yuexin Ma, Lan Xu, Jingyi Yu, Jingya Wang\*
 
-[[**paper**]](https://arxiv.org/pdf/2302.01058.pdf) [[**project**]](https://juzezhang.github.io/IKOL-webpage/) [[**code**]](https://github.com/Juzezhang/IKOL)
+[[**paper**]](https://doi.org/10.1609/aaai.v37i3.25454) [[**project**]](https://juzezhang.github.io/IKOL-webpage/) [[**code**]](https://github.com/Juzezhang/IKOL)
 </div>
 </div>
 
@@ -677,7 +636,7 @@ Juze Zhang, **Ye Shi\***, Yuexin Ma, Lan Xu, Jingyi Yu, Jingya Wang\*
 
 Chunlin Yu, **Ye Shi**, Zimo Liu, Shenghua Gao, Jingya Wang\*
 
-[[**paper**]](https://arxiv.org/pdf/2211.16201.pdf) [[**project**]](https://cly234.github.io/KRKC-projectpage/) [[**code**]](https://github.com/cly234/LReID-KRKC)
+[[**paper**]](https://ojs.aaai.org/index.php/AAAI/article/view/25436) [[**project**]](https://cly234.github.io/KRKC-projectpage/) [[**code**]](https://github.com/cly234/LReID-KRKC)
 </div>
 </div>
 
@@ -688,7 +647,7 @@ Chunlin Yu, **Ye Shi**, Zimo Liu, Shenghua Gao, Jingya Wang\*
 
 Wanxing Chang, **Ye Shi\***, Hoang Duong Tuan, Jingya Wang\*
 
-[[**paper**]](https://proceedings.neurips.cc/paper_files/paper/2022/file/bda6843dbbca0b09b8769122e0928fad-Paper-Conference.pdf) [[**project**]](https://changwxx.github.io/UniOT-webpage/) [[**code**]]( https://github.com/changwxx/UniOT-for-UniDA) [[**video**]](https://www.youtube.com/watch?v=RwogtOEUPQQ) [[**VALSE**]](https://www.bilibili.com/video/BV1NM411L7BB/?spm_id_from=333.337.search-card.all.click&vd_source=8275a2758ee7d2cac0897efeb47abf25%2F)
+[[**paper**]](https://proceedings.neurips.cc/paper_files/paper/2022/file/bda6843dbbca0b09b8769122e0928fad-Paper-Conference.pdf) [[**project**]](https://changwxx.github.io/UniOT-webpage/) [[**code**]](https://github.com/changwxx/UniOT-for-UniDA) [[**video**]](https://www.youtube.com/watch?v=RwogtOEUPQQ) [[**VALSE**]](https://www.bilibili.com/video/BV1NM411L7BB/?spm_id_from=333.337.search-card.all.click&vd_source=8275a2758ee7d2cac0897efeb47abf25%2F)
 
 </div>
 </div>
@@ -769,8 +728,8 @@ Juze Zhang, Jingya Wang\*, **Ye Shi\***, Lan Xu, Fei Gao, Jingyi Yu
 --> 
 
 # 📖 Educations
-- *2014.02 - 2018.11*, Ph.D., University of Technology Sydney, NSW, Australia. 
-- *2009.09 - 2013.06*, B.S., Northwestern Polytechnical University, Xi'an, China. 
+- *2014.02 - 2018.11*, Ph.D. in Applied Mathematics, University of Technology Sydney, NSW, Australia.
+- *2009.09 - 2013.06*, B.S. in Statistics, Northwestern Polytechnical University, Xi'an, China.
 
 # 💻 Work Experience
 - **Tenure-track Assistant Professor** (2021.01 -now): 
@@ -783,6 +742,11 @@ School of Information Science and Technology, ShanghaiTech University.
   + Supervisor: Prof. Andrey V. Savkin, E-mail: a.savkin@unsw.edu.au
 
 # 🎖️ Awards 
+
+- *2026* My doctoral student Shutong Ding received a Graduate National Scholarship and was selected as one of 100 exemplary graduate recipients nationwide.
+- *2026* Our student team won second prize in Shanghai's Zhixing Cup for its project on holiday care for rural children whose parents work away from home. I was one of four faculty advisors.
+- *2025* Excellent Teacher Award, ShanghaiTech University (conferred in January 2026).
+- *2025* Excellent Research Award, School of Information Science and Technology, ShanghaiTech University.
 - *2025* Our paper UniDB won <strong>Outstanding Paper Award</strong> of ICLR 2025 DeLTa Workshop. 
 - *2024* My students received the <strong>NeurIPS 2023 Scholar Award</strong>. 
 - *2021* <strong>Best Student Paper Award</strong> (Corresponding author) at Australia Artificial Intelligence Institute. 
@@ -797,10 +761,15 @@ School of Information Science and Technology, ShanghaiTech University.
 - *2010* <strong>National Scholarship</strong>, Chinese Ministry of Education, China. 
 
 # 💬 Talks 
+
+- *2026.12.09*, Self-Evolving Physical Intelligence through Interactive Worlds and Reinforcement Learning, invited seminar at Shenzhen Loop Area Institute. [Seminar announcement](https://www.slai.edu.cn/zh-hans/event/718)
+- *2026.03*, NVIDIA GTC 2026.
+- *2025.09*, CSIG 2025, Qingdao.
+- *2025.08*, AI for Engineering Conference 2025, Harbin.
 - *2025.06*, Diffusion-driven Embodied AI: Breakthroughs in Theory and Algorithmic Frontiers, the Vision And Learning Seminar (VALSE) 2025. 
 - *2025.05*, Generative Models for Humanoid Locomotion and Manipulation, the 2025 Zhangjiang Embodied AI Conference. 
 - *2024.10*, Controllable diffusion and optimization models for generation and decision in Embodied AI, RLChina 2024. 
-- *2024.04*, Model-Data Hybrid-Driven Embodied Agents: Fundamentals and Applications, The 1st China Embodied AI Conference. 
+- *2024.03*, Model-Data Hybrid-Driven Embodied Agents: Fundamentals and Applications, The 1st China Embodied AI Conference. 
 - *2023.11*, Towards Responsible Decision and Control via Implicit Networks, RLChina 2023. 
 - *2019.10*, Joint Coordination of Plug-in Electrical Vehicles Charging and Smart Grid Operations, IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids, Beijing.
 - *2018.04*, Nonconvex and nonsmooth optimization in smart grids, International Forum for Interdisciplinary Sciences and Engineering Open Forum, Wuhan University.
@@ -809,7 +778,9 @@ School of Information Science and Technology, ShanghaiTech University.
 
 # 🕴️ Activities
 - **Area Chair**
-  NeurIPS 2025, ICLR 2026.
+  NeurIPS 2025, ICLR 2026, CoRL 2026. I am also serving as an Area Chair for the forthcoming ICLR 2027.
+- **Workshop Co-organizer**
+  [Human-Robot-Scene Interaction and Collaboration](https://human-robot-scene.github.io/), ICCV 2025.
 - **Session Chair**
 The 10th IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm 2019).
 - **Program committee**
